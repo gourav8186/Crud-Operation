@@ -1,0 +1,25 @@
+{
+  "users": [
+    {
+      "name": "Sunil Panwar",
+      "username": "sunilpanwar",
+      "email": "panwarsunil64121@gmail.com",
+      "age": 26,
+      "id": "3"
+    },
+    {
+      "id": "5",
+      "name": "Sumer Choudhary",
+      "username": "sumerchoudhary",
+      "email": "sumer.choudhary@example.com",
+      "age": "28"
+    },
+    {
+      "name": "Gourav Suthar",
+      "username": "gourav8186",
+      "email": "gouravsuthar564@gmail.com",
+      "age": 25,
+      "id": "7e97"
+    }
+  ]
+}
